@@ -1,0 +1,57 @@
+{
+  "appConstant": {
+    "close": "Chiudi",
+    "score": "Punteggio",
+    "best_score": "Miglior Punteggio",
+    "true": "Vero",
+    "false": "Falso",
+    "level": "Livello"
+  },
+
+  "settings": {
+    "title": "Impostazioni",
+    "sounds": "Suoni",
+    "music": "Musica",
+    "vibration": "Vibrazione",
+    "on": "Attivato",
+    "off": "Disattivato",
+    "soundAndVibration": "Suono e Vibrazione",
+    "selectLanguage": "Lingua",
+    "targetLanguage": "Lingua Obiettivo",
+    "sourceLanguage": "Lingua di Origine"
+  },
+  "language": {
+    "english": "Inglese",
+    "turkish": "Turco",
+    "german": "Tedesco",
+    "french": "Francese",
+    "spanish": "Spagnolo",
+    "italian": "Italiano",
+    "portuguese": "Portoghese",
+    "swedish": "Svedese",
+    "hindi": "Hindi",
+    "urdu": "Urdu",
+    "arabic": "Arabo",
+    "russian": "Russo",
+    "chinese": "Cinese",
+    "japanese": "Giapponese",
+    "korean": "Coreano",
+    "indonesian": "Indonesiano",
+    "polish": "Polacco",
+    "czech": "Ceco",
+    "romanian": "Rumeno"
+  },
+  "paywall": {
+    "description": "Accesso illimitato ovunque senza connessione Internet, impara e divertiti",
+    "shortDescription": "Ottieni l'accesso Premium",
+    "monthly": "Mensile",
+    "annual": "Annuale",
+    "termOfUse": "Termini di utilizzo",
+    "privacyTerms": "Termini di privacy",
+    "restorePurchase": "Ripristina acquisti",
+    "dialogTitle": "Informazioni sulla Sottoscrizione",
+    "dialogTrue": "Acquisto Riuscito",
+    "dialogFalse": "Acquisto Non Riuscito"
+  }
+
+}

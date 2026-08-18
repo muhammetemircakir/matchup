@@ -1,0 +1,57 @@
+{
+  "appConstant": {
+    "close": "Close",
+    "score": "Score",
+    "best_score": "Best Score",
+    "true": "True",
+    "false": "False",
+    "level": "Level"
+  },
+
+  "settings": {
+    "title": "Settings",
+    "sounds": "Sounds",
+    "music": "Music",
+    "vibration": "Vibration",
+    "on": "On",
+    "off": "Off",
+    "soundAndVibration": "Sound And Vibration",
+    "selectLanguage": "Language",
+    "targetLanguage": "Target Language",
+    "sourceLanguage": "Source Language"
+  },
+  "language": {
+    "english": "English",
+    "turkish": "Turkish",
+    "german": "German",
+    "french": "French",
+    "spanish": "Spanish",
+    "italian": "Italian",
+    "portuguese": "Portuguese",
+    "swedish": "Swedish",
+    "hindi": "Hindi",
+    "urdu": "Urdu",
+    "arabic": "Arabic",
+    "russian": "Russian",
+    "chinese": "Chinese",
+    "japanese": "Japanese",
+    "korean": "Korean",
+    "indonesian": "Indonesian",
+    "polish": "Polish",
+    "czech": "Czech",
+    "romanian": "Romanian"
+  },
+  "paywall": {
+    "description": "Learn and have fun everywhere with unlimited offline access",
+    "shortDescription": "Get Premium Access",
+    "monthly": "Monthly",
+    "annual": "Annual",
+    "termOfUse": "Terms of Use",
+    "privacyTerms": "Privacy Terms",
+    "restorePurchase": "Restore Purchases",
+    "dialogTitle": "Subscription Information",
+    "dialogTrue": "Purchase Successful",
+    "dialogFalse": "Purchase Unsuccessful"
+  }
+
+}

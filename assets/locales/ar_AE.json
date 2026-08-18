@@ -1,0 +1,55 @@
+{
+  "appConstant": {
+    "close": "إغلاق",
+    "score": "النقاط",
+    "best_score": "أفضل نقاط",
+    "true": "صحيح",
+    "false": "خاطئ",
+    "level": "المستوى"
+  },
+  "settings": {
+    "title": "الإعدادات",
+    "sounds": "الأصوات",
+    "music": "الموسيقى",
+    "vibration": "الاهتزاز",
+    "on": "مفعل",
+    "off": "معطل",
+    "soundAndVibration": "الصوت والاهتزاز",
+    "selectLanguage": "اللغة",
+    "targetLanguage": "اللغة المستهدفة",
+    "sourceLanguage": "اللغة الأصلية"
+  },
+  "language": {
+    "english": "الإنجليزية",
+    "turkish": "التركية",
+    "german": "الألمانية",
+    "french": "الفرنسية",
+    "spanish": "الإسبانية",
+    "italian": "الإيطالية",
+    "portuguese": "البرتغالية",
+    "swedish": "السويدية",
+    "hindi": "الهندية",
+    "urdu": "الأردية",
+    "arabic": "العربية",
+    "russian": "الروسية",
+    "chinese": "الصينية",
+    "japanese": "اليابانية",
+    "korean": "الكورية",
+    "indonesian": "الإندونيسية",
+    "polish": "البولندية",
+    "czech": "التشيكية",
+    "romanian": "الرومانية"
+  },
+  "paywall": {
+    "description": "تعلم واستمتع في كل مكان مع وصول غير محدود دون الحاجة إلى اتصال بالإنترنت",
+    "shortDescription": "احصل على وصول مميز",
+    "monthly": "شهريًا",
+    "annual": "سنويًا",
+    "termOfUse": "شروط الاستخدام",
+    "privacyTerms": "شروط الخصوصية",
+    "restorePurchase": "استعادة المشتريات",
+    "dialogTitle": "معلومات الاشتراك",
+    "dialogTrue": "تم الشراء بنجاح",
+    "dialogFalse": "فشل الشراء"
+  }
+}

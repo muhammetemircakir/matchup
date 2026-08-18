@@ -1,0 +1,56 @@
+{
+  "appConstant": {
+    "close": "بند کریں",
+    "score": "نمبر",
+    "best_score": "بہترین نمبر",
+    "true": "سچ",
+    "false": "غلط",
+    "level": "سطح"
+  },
+
+  "settings": {
+    "title": "ترتیبات",
+    "sounds": "آوازیں",
+    "music": "موسیقی",
+    "vibration": "لرزش",
+    "on": "چالو",
+    "off": "بند",
+    "soundAndVibration": "آواز اور لرزش",
+    "selectLanguage": "زبان منتخب کریں",
+    "targetLanguage": "مقصد کی زبان",
+    "sourceLanguage": "ابتدائی زبان"
+  },
+  "language": {
+    "english": "انگریزی",
+    "turkish": "ترکی",
+    "german": "جرمن",
+    "french": "فرانسیسی",
+    "spanish": "ہسپانوی",
+    "italian": "اطالوی",
+    "portuguese": "پرتگالیز",
+    "swedish": "سویڈش",
+    "hindi": "ہندی",
+    "urdu": "اردو",
+    "arabic": "عربی",
+    "russian": "روسی",
+    "chinese": "چینی",
+    "japanese": "جاپانی",
+    "korean": "کوریائی",
+    "indonesian": "انڈونیشیائی",
+    "polish": "پولش",
+    "czech": "چیک",
+    "romanian": "رومانیائی"
+  },
+  "paywall": {
+    "description": "ہر جگہ سیکھیں اور مزے کریں بے لاگ ایکسیس کے ساتھ",
+    "shortDescription": "پریمیم ایکسیس حاصل کریں",
+    "monthly": "ماہانہ",
+    "annual": "سالانہ",
+    "termOfUse": "استعمال کی شرائط",
+    "privacyTerms": "رازداری کی شرائط",
+    "restorePurchase": "خریداری دوبارہ حاصل کریں",
+    "dialogTitle": "اشتراک کی معلومات",
+    "dialogTrue": "خرید موفق ہوگئی",
+    "dialogFalse": "خرید ناکام ہوگئی"
+  }
+}

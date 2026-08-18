@@ -1,0 +1,55 @@
+{
+  "appConstant": {
+    "close": "Kapat",
+    "score": "Puan",
+    "best_score": "En Yüksek Puan",
+    "true": "Doğru",
+    "false": "Yanlış",
+    "level": "Seviye"
+  },
+  "settings": {
+    "title": "Ayarlar",
+    "sounds": "Sesler",
+    "music": "Müzik",
+    "vibration": "Titreşim",
+    "on": "Açık",
+    "off": "Kapalı",
+    "soundAndVibration": "Ses Ve Titreşim",
+    "selectLanguage": "Dil",
+    "targetLanguage": "Hedef Dil",
+    "sourceLanguage": "Kaynak Dil"
+  },
+  "language":{
+    "english": "İngilizce",
+    "turkish": "Türkçe",
+    "german": "Almanca",
+    "french": "Fransızca",
+    "spanish": "İspanyolca",
+    "italian": "İtalyanca",
+    "portuguese": "Portekizce",
+    "swedish": "İsveççe",
+    "hindi": "Hintçe",
+    "urdu": "Urduca",
+    "arabic": "Arapça",
+    "russian": "Rusça",
+    "chinese": "Çince",
+    "japanese": "Japonca",
+    "korean": "Korece",
+    "indonesian": "Endonezyaca",
+    "polish": "Polonya",
+    "czech": "Çekce",
+    "romanian": "Romen"
+  },
+  "paywall": {
+    "description": "İnternetsiz sınırsız erişim heryerde öğren ve eğlen",
+    "shortDescription": "Premium Erişim Alın",
+    "monthly": "Aylık",
+    "annual": "Yıllık",
+    "termOfUse": "Kullanım Koşulları",
+    "privacyTerms": "Gizlilik Koşulları",
+    "restorePurchase": "Satın Alımları Geri Yükle",
+    "dialogTitle": "Abonelik Bilgisi",
+    "dialogTrue": "Satın Alma Başarılı",
+    "dialogFalse": "Satın Alma Başarısız"
+  }
+}

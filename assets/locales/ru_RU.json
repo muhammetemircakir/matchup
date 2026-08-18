@@ -1,0 +1,56 @@
+{
+  "appConstant": {
+    "close": "Закрыть",
+    "score": "Очки",
+    "best_score": "Лучший Результат",
+    "true": "Правда",
+    "false": "Ложь",
+    "level": "Уровень"
+  },
+
+  "settings": {
+    "title": "Настройки",
+    "sounds": "Звуки",
+    "music": "Музыка",
+    "vibration": "Вибрация",
+    "on": "Включено",
+    "off": "Выключено",
+    "soundAndVibration": "Звук и Вибрация",
+    "selectLanguage": "Язык",
+    "targetLanguage": "Целевой Язык",
+    "sourceLanguage": "Исходный Язык"
+  },
+  "language": {
+    "english": "Английский",
+    "turkish": "Турецкий",
+    "german": "Немецкий",
+    "french": "Французский",
+    "spanish": "Испанский",
+    "italian": "Итальянский",
+    "portuguese": "Португальский",
+    "swedish": "Шведский",
+    "hindi": "Хинди",
+    "urdu": "Урду",
+    "arabic": "Арабский",
+    "russian": "Русский",
+    "chinese": "Китайский",
+    "japanese": "Японский",
+    "korean": "Корейский",
+    "indonesian": "Индонезийский",
+    "polish": "Польский",
+    "czech": "Чешский",
+    "romanian": "Румынский"
+  },
+  "paywall": {
+    "description": "Учитесь и развлекайтесь везде с неограниченным офлайн-доступом",
+    "shortDescription": "Получите Премиум-доступ",
+    "monthly": "Ежемесячно",
+    "annual": "Ежегодно",
+    "termOfUse": "Условия использования",
+    "privacyTerms": "Политика конфиденциальности",
+    "restorePurchase": "Восстановить покупки",
+    "dialogTitle": "Информация о подписке",
+    "dialogTrue": "Покупка успешна",
+    "dialogFalse": "Покупка не удалась"
+  }
+}

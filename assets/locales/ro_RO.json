@@ -1,0 +1,56 @@
+{
+  "appConstant": {
+    "close": "Închide",
+    "score": "Scor",
+    "best_score": "Cel mai bun scor",
+    "true": "Adevărat",
+    "false": "Fals",
+    "level": "Nivel"
+  },
+
+  "settings": {
+    "title": "Setări",
+    "sounds": "Sunete",
+    "music": "Muzică",
+    "vibration": "Vibrație",
+    "on": "Activat",
+    "off": "Dezactivat",
+    "soundAndVibration": "Sunet și Vibrație",
+    "selectLanguage": "Limba",
+    "targetLanguage": "Limba Țintă",
+    "sourceLanguage": "Limba Sursă"
+  },
+  "language": {
+    "english": "Engleză",
+    "turkish": "Turcă",
+    "german": "Germană",
+    "french": "Franceză",
+    "spanish": "Spaniolă",
+    "italian": "Italiană",
+    "portuguese": "Portugheză",
+    "swedish": "Suedeză",
+    "hindi": "Hindi",
+    "urdu": "Urdu",
+    "arabic": "Arabă",
+    "russian": "Rusă",
+    "chinese": "Chineză",
+    "japanese": "Japoneză",
+    "korean": "Coreeană",
+    "indonesian": "Indoneziană",
+    "polish": "Poloneză",
+    "czech": "Cehă",
+    "romanian": "Română"
+  },
+  "paywall": {
+    "description": "Învață și distrează-te oriunde, cu acces nelimitat offline",
+    "shortDescription": "Obține Acces Premium",
+    "monthly": "Lunar",
+    "annual": "Anual",
+    "termOfUse": "Termeni de Utilizare",
+    "privacyTerms": "Termeni de Confidențialitate",
+    "restorePurchase": "Restaurează Achizițiile",
+    "dialogTitle": "Informații despre Abonament",
+    "dialogTrue": "Achiziție Reușită",
+    "dialogFalse": "Achiziție Nereușită"
+  }
+}

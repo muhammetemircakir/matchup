@@ -1,0 +1,58 @@
+{
+  "appConstant": {
+    "close": "닫기",
+    "score": "점수",
+    "best_score": "최고 점수",
+    "true": "참",
+    "false": "거짓",
+    "level": "레벨"
+  },
+
+  "settings": {
+    "title": "설정",
+    "sounds": "사운드",
+    "music": "음악",
+    "vibration": "진동",
+    "on": "켜기",
+    "off": "끄기",
+    "soundAndVibration": "사운드 및 진동",
+    "selectLanguage": "언어 선택",
+    "targetLanguage": "대상 언어",
+    "sourceLanguage": "원본 언어"
+  },
+
+  "language": {
+    "english": "영어",
+    "turkish": "터키어",
+    "german": "독일어",
+    "french": "프랑스어",
+    "spanish": "스페인어",
+    "italian": "이탈리아어",
+    "portuguese": "포르투갈어",
+    "swedish": "스웨덴어",
+    "hindi": "힌디어",
+    "urdu": "우르두어",
+    "arabic": "아라비아어",
+    "russian": "러시아어",
+    "chinese": "중국어",
+    "japanese": "일본어",
+    "korean": "한국어",
+    "indonesian": "인도네시아어",
+    "polish": "폴란드어",
+    "czech": "체코어",
+    "romanian": "루마니아어"
+  },
+
+  "paywall": {
+    "description": "무제한 오프라인 액세스로 어디서든 학습하고 즐기세요",
+    "shortDescription": "프리미엄 액세스 획득",
+    "monthly": "월간",
+    "annual": "연간",
+    "termOfUse": "이용 약관",
+    "privacyTerms": "개인정보 처리 방침",
+    "restorePurchase": "구매 복원",
+    "dialogTitle": "구독 정보",
+    "dialogTrue": "구매 성공",
+    "dialogFalse": "구매 실패"
+  }
+}

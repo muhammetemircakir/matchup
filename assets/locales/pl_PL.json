@@ -1,0 +1,56 @@
+{
+  "appConstant": {
+    "close": "Zamknij",
+    "score": "Wynik",
+    "best_score": "Najlepszy Wynik",
+    "true": "Prawda",
+    "false": "Fałsz",
+    "level": "Poziom"
+  },
+
+  "settings": {
+    "title": "Ustawienia",
+    "sounds": "Dźwięki",
+    "music": "Muzyka",
+    "vibration": "Wibracje",
+    "on": "Włączone",
+    "off": "Wyłączone",
+    "soundAndVibration": "Dźwięk i Wibracja",
+    "selectLanguage": "Język",
+    "targetLanguage": "Język Docelowy",
+    "sourceLanguage": "Język Źródłowy"
+  },
+  "language": {
+    "english": "Angielski",
+    "turkish": "Turecki",
+    "german": "Niemiecki",
+    "french": "Francuski",
+    "spanish": "Hiszpański",
+    "italian": "Włoski",
+    "portuguese": "Portugalski",
+    "swedish": "Szwedzki",
+    "hindi": "Hinduski",
+    "urdu": "Urdu",
+    "arabic": "Arabski",
+    "russian": "Rosyjski",
+    "chinese": "Chiński",
+    "japanese": "Japoński",
+    "korean": "Koreański",
+    "indonesian": "Indonezyjski",
+    "polish": "Polski",
+    "czech": "Czeski",
+    "romanian": "Rumuński"
+  },
+  "paywall": {
+    "description": "Ucz się i baw się wszędzie z nieograniczonym dostępem offline",
+    "shortDescription": "Uzyskaj Dostęp Premium",
+    "monthly": "Miesięczny",
+    "annual": "Roczny",
+    "termOfUse": "Warunki korzystania",
+    "privacyTerms": "Warunki prywatności",
+    "restorePurchase": "Przywróć Zakupy",
+    "dialogTitle": "Informacje o Subskrypcji",
+    "dialogTrue": "Zakup Udany",
+    "dialogFalse": "Zakup Nieudany"
+  }
+}

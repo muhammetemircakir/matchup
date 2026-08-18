@@ -1,0 +1,57 @@
+{
+  "appConstant": {
+    "close": "Fechar",
+    "score": "Pontuação",
+    "best_score": "Melhor Pontuação",
+    "true": "Verdadeiro",
+    "false": "Falso",
+    "level": "Nível"
+  },
+
+  "settings": {
+    "title": "Configurações",
+    "sounds": "Sons",
+    "music": "Música",
+    "vibration": "Vibração",
+    "on": "Ligado",
+    "off": "Desligado",
+    "soundAndVibration": "Som e Vibração",
+    "selectLanguage": "Idioma",
+    "targetLanguage": "Idioma Alvo",
+    "sourceLanguage": "Idioma de Origem"
+  },
+  "language": {
+    "english": "Inglês",
+    "turkish": "Turco",
+    "german": "Alemão",
+    "french": "Francês",
+    "spanish": "Espanhol",
+    "italian": "Italiano",
+    "portuguese": "Português",
+    "swedish": "Sueco",
+    "hindi": "Hindi",
+    "urdu": "Urdu",
+    "arabic": "Árabe",
+    "russian": "Russo",
+    "chinese": "Chinês",
+    "japanese": "Japonês",
+    "korean": "Coreano",
+    "indonesian": "Indonésio",
+    "polish": "Polonês",
+    "czech": "Tcheco",
+    "romanian": "Romeno"
+  },
+  "paywall": {
+    "description": "Acesso ilimitado em qualquer lugar sem conexão à Internet, aprenda e divirta-se",
+    "shortDescription": "Obtenha Acesso Premium",
+    "monthly": "Mensal",
+    "annual": "Anual",
+    "termOfUse": "Termos de Uso",
+    "privacyTerms": "Termos de Privacidade",
+    "restorePurchase": "Restaurar Compras",
+    "dialogTitle": "Informações de Assinatura",
+    "dialogTrue": "Compra Bem-sucedida",
+    "dialogFalse": "Compra Mal-sucedida"
+  }
+
+}

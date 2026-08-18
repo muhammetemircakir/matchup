@@ -1,0 +1,56 @@
+{
+  "appConstant": {
+    "close": "Zavřít",
+    "score": "Skóre",
+    "best_score": "Nejlepší Skóre",
+    "true": "Pravda",
+    "false": "Nepravda",
+    "level": "Úroveň"
+  },
+
+  "settings": {
+    "title": "Nastavení",
+    "sounds": "Zvuky",
+    "music": "Hudba",
+    "vibration": "Vibrace",
+    "on": "Zapnuto",
+    "off": "Vypnuto",
+    "soundAndVibration": "Zvuk a Vibrace",
+    "selectLanguage": "Jazyk",
+    "targetLanguage": "Cílový Jazyk",
+    "sourceLanguage": "Zdrojový Jazyk"
+  },
+  "language": {
+    "english": "Angličtina",
+    "turkish": "Turečtina",
+    "german": "Němčina",
+    "french": "Francouzština",
+    "spanish": "Španělština",
+    "italian": "Italština",
+    "portuguese": "Portugalština",
+    "swedish": "Švédština",
+    "hindi": "Hindština",
+    "urdu": "Urdu",
+    "arabic": "Arabština",
+    "russian": "Ruština",
+    "chinese": "Čínština",
+    "japanese": "Japonština",
+    "korean": "Korejština",
+    "indonesian": "Indonéština",
+    "polish": "Polština",
+    "czech": "Čeština",
+    "romanian": "Rumunština"
+  },
+  "paywall": {
+    "description": "Učte se a bavte se všude s neomezeným offline přístupem",
+    "shortDescription": "Získejte Prémiový Přístup",
+    "monthly": "Měsíčně",
+    "annual": "Ročně",
+    "termOfUse": "Podmínky Používání",
+    "privacyTerms": "Ochrana Osobních Údajů",
+    "restorePurchase": "Obnovit Nákupy",
+    "dialogTitle": "Informace o Předplatném",
+    "dialogTrue": "Nákup Úspěšný",
+    "dialogFalse": "Nákup Neúspěšný"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "appConstant": {
+    "close": "Tutup",
+    "score": "Skor",
+    "best_score": "En Tinggi Skor",
+    "true": "Benar",
+    "false": "Salah",
+    "level": "Tingkat"
+  },
+
+  "settings": {
+    "title": "Pengaturan",
+    "sounds": "Suara",
+    "music": "Musik",
+    "vibration": "Getaran",
+    "on": "Hidup",
+    "off": "Mati",
+    "soundAndVibration": "Suara dan Getaran",
+    "selectLanguage": "Pilih Bahasa",
+    "targetLanguage": "Bahasa Tujuan",
+    "sourceLanguage": "Bahasa Sumber"
+  },
+  "language": {
+    "english": "Inggris",
+    "turkish": "Turki",
+    "german": "Jerman",
+    "french": "Prancis",
+    "spanish": "Spanyol",
+    "italian": "Italia",
+    "portuguese": "Portugis",
+    "swedish": "Swedia",
+    "hindi": "Hindi",
+    "urdu": "Urdu",
+    "arabic": "Arab",
+    "russian": "Rusia",
+    "chinese": "Cina",
+    "japanese": "Jepang",
+    "korean": "Korea",
+    "indonesian": "Indonesia",
+    "polish": "Polandia",
+    "czech": "Ceko",
+    "romanian": "Rumania"
+  },
+  "paywall": {
+    "description": "Belajar dan bersenang-senang di mana saja dengan akses offline tanpa batas",
+    "shortDescription": "Dapatkan Akses Premium",
+    "monthly": "Bulanan",
+    "annual": "Tahunan",
+    "termOfUse": "Syarat Penggunaan",
+    "privacyTerms": "Ketentuan Privasi",
+    "restorePurchase": "Pulihkan Pembelian",
+    "dialogTitle": "Informasi Langganan",
+    "dialogTrue": "Pembelian Berhasil",
+    "dialogFalse": "Pembelian Gagal"
+  }
+}

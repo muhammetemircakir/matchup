@@ -1,0 +1,56 @@
+{
+  "appConstant": {
+    "close": "बंद करें",
+    "score": "स्कोर",
+    "best_score": "सर्वश्रेष्ठ स्कोर",
+    "true": "सच्चा",
+    "false": "झूठा",
+    "level": "स्तर"
+  },
+
+  "settings": {
+    "title": "सेटिंग्स",
+    "sounds": "ध्वनियाँ",
+    "music": "संगीत",
+    "vibration": "वाइब्रेशन",
+    "on": "चालू",
+    "off": "बंद",
+    "soundAndVibration": "ध्वनि और वाइब्रेशन",
+    "selectLanguage": "भाषा चुनें",
+    "targetLanguage": "लक्षित भाषा",
+    "sourceLanguage": "स्रोत भाषा"
+  },
+  "language": {
+    "english": "अंग्रेज़ी",
+    "turkish": "तुर्की",
+    "german": "जर्मन",
+    "french": "फ्रेंच",
+    "spanish": "स्पैनिश",
+    "italian": "इतालवी",
+    "portuguese": "पुर्तगाली",
+    "swedish": "स्वीडिश",
+    "hindi": "हिन्दी",
+    "urdu": "उर्दू",
+    "arabic": "अरबी",
+    "russian": "रूसी",
+    "chinese": "चीनी",
+    "japanese": "जापानी",
+    "korean": "कोरियाई",
+    "indonesian": "इंडोनेशियाई",
+    "polish": "पोलिश",
+    "czech": "चेक",
+    "romanian": "रोमानियाई"
+  },
+  "paywall": {
+    "description": "हर जगह सीखें और मज़ा करें अनलिमिटेड ऑफ़लाइन एक्सेस के साथ",
+    "shortDescription": "प्रीमियम एक्सेस प्राप्त करें",
+    "monthly": "मासिक",
+    "annual": "वार्षिक",
+    "termOfUse": "उपयोग की शर्तें",
+    "privacyTerms": "गोपनीयता शर्तें",
+    "restorePurchase": "खरीदी गई वस्तुओं को पुनर्स्थापित करें",
+    "dialogTitle": "सदस्यता जानकारी",
+    "dialogTrue": "खरीद सफल",
+    "dialogFalse": "खरीद असफल"
+  }
+}

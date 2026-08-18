@@ -1,0 +1,57 @@
+{
+  "appConstant": {
+    "close": "Schließen",
+    "score": "Punktzahl",
+    "best_score": "Beste Punktzahl",
+    "true": "Wahr",
+    "false": "Falsch",
+    "level": "Level"
+  },
+
+  "settings": {
+    "title": "Einstellungen",
+    "sounds": "Geräusche",
+    "music": "Musik",
+    "vibration": "Vibration",
+    "on": "An",
+    "off": "Aus",
+    "soundAndVibration": "Ton und Vibration",
+    "selectLanguage": "Sprache",
+    "targetLanguage": "Zielsprache",
+    "sourceLanguage": "Ausgangssprache"
+  },
+  "language": {
+    "english": "Englisch",
+    "turkish": "Türkisch",
+    "german": "Deutsch",
+    "french": "Französisch",
+    "spanish": "Spanisch",
+    "italian": "Italienisch",
+    "portuguese": "Portugiesisch",
+    "swedish": "Schwedisch",
+    "hindi": "Hindi",
+    "urdu": "Urdu",
+    "arabic": "Arabisch",
+    "russian": "Russisch",
+    "chinese": "Chinesisch",
+    "japanese": "Japanisch",
+    "korean": "Koreanisch",
+    "indonesian": "Indonesisch",
+    "polish": "Polnisch",
+    "czech": "Tschechisch",
+    "romanian": "Rumänisch"
+  },
+  "paywall": {
+    "description": "Überall unbegrenzter Zugang ohne Internet, lernen und Spaß haben",
+    "shortDescription": "Premium-Zugang erhalten",
+    "monthly": "Monatlich",
+    "annual": "Jährlich",
+    "termOfUse": "Nutzungsbedingungen",
+    "privacyTerms": "Datenschutzbestimmungen",
+    "restorePurchase": "Käufe wiederherstellen",
+    "dialogTitle": "Abonnementinformationen",
+    "dialogTrue": "Kauf erfolgreich",
+    "dialogFalse": "Kauf fehlgeschlagen"
+  }
+
+}

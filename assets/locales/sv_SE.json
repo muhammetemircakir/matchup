@@ -1,0 +1,58 @@
+{
+  "appConstant": {
+    "close": "Stäng",
+    "score": "Poäng",
+    "best_score": "Bästa Poäng",
+    "true": "Sant",
+    "false": "Falskt",
+    "level": "Nivå"
+  },
+
+  "settings": {
+    "title": "Inställningar",
+    "sounds": "Ljud",
+    "music": "Musik",
+    "vibration": "Vibration",
+    "on": "På",
+    "off": "Av",
+    "soundAndVibration": "Ljud och Vibration",
+    "selectLanguage": "Språk",
+    "targetLanguage": "Målspråk",
+    "sourceLanguage": "Källspråk"
+  },
+
+  "language": {
+    "english": "Engelska",
+    "turkish": "Turkiska",
+    "german": "Tyska",
+    "french": "Franska",
+    "spanish": "Spanska",
+    "italian": "Italienska",
+    "portuguese": "Portugisiska",
+    "swedish": "Svenska",
+    "hindi": "Hindi",
+    "urdu": "Urdu",
+    "arabic": "Arabiska",
+    "russian": "Ryska",
+    "chinese": "Kinesiska",
+    "japanese": "Japanska",
+    "korean": "Koreanska",
+    "indonesian": "Indonesiska",
+    "polish": "Polska",
+    "czech": "Tjeckiska",
+    "romanian": "Rumänska"
+  },
+
+  "paywall": {
+    "description": "Lär dig och ha roligt överallt med obegränsad offline-åtkomst",
+    "shortDescription": "Få Premium-åtkomst",
+    "monthly": "Månadsvis",
+    "annual": "Årlig",
+    "termOfUse": "Användarvillkor",
+    "privacyTerms": "Sekretessvillkor",
+    "restorePurchase": "Återställ köp",
+    "dialogTitle": "Prenumerationsinformation",
+    "dialogTrue": "Köp lyckades",
+    "dialogFalse": "Köp misslyckades"
+  }
+}

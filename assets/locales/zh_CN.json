@@ -1,0 +1,56 @@
+{
+  "appConstant": {
+    "close": "关闭",
+    "score": "得分",
+    "best_score": "最佳得分",
+    "true": "真",
+    "false": "假",
+    "level": "级别"
+  },
+
+  "settings": {
+    "title": "设置",
+    "sounds": "声音",
+    "music": "音乐",
+    "vibration": "振动",
+    "on": "开",
+    "off": "关",
+    "soundAndVibration": "声音和振动",
+    "selectLanguage": "语言",
+    "targetLanguage": "目标语言",
+    "sourceLanguage": "源语言"
+  },
+  "language": {
+    "english": "英语",
+    "turkish": "土耳其语",
+    "german": "德语",
+    "french": "法语",
+    "spanish": "西班牙语",
+    "italian": "意大利语",
+    "portuguese": "葡萄牙语",
+    "swedish": "瑞典语",
+    "hindi": "印地语",
+    "urdu": "乌尔都语",
+    "arabic": "阿拉伯语",
+    "russian": "俄语",
+    "chinese": "中文",
+    "japanese": "日语",
+    "korean": "韩语",
+    "indonesian": "印尼语",
+    "polish": "波兰语",
+    "czech": "捷克语",
+    "romanian": "罗马尼亚语"
+  },
+  "paywall": {
+    "description": "随时随地学习和娱乐，享受无限离线访问",
+    "shortDescription": "获取高级访问权限",
+    "monthly": "每月",
+    "annual": "每年",
+    "termOfUse": "使用条款",
+    "privacyTerms": "隐私条款",
+    "restorePurchase": "恢复购买",
+    "dialogTitle": "订阅信息",
+    "dialogTrue": "购买成功",
+    "dialogFalse": "购买失败"
+  }
+}

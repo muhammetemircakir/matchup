@@ -1,0 +1,56 @@
+{
+  "appConstant": {
+    "close": "閉じる",
+    "score": "スコア",
+    "best_score": "ベストスコア",
+    "true": "真",
+    "false": "偽",
+    "level": "レベル"
+  },
+
+  "settings": {
+    "title": "設定",
+    "sounds": "音",
+    "music": "音楽",
+    "vibration": "振動",
+    "on": "オン",
+    "off": "オフ",
+    "soundAndVibration": "音と振動",
+    "selectLanguage": "言語を選択",
+    "targetLanguage": "目標言語",
+    "sourceLanguage": "元の言語"
+  },
+  "language": {
+    "english": "英語",
+    "turkish": "トルコ語",
+    "german": "ドイツ語",
+    "french": "フランス語",
+    "spanish": "スペイン語",
+    "italian": "イタリア語",
+    "portuguese": "ポルトガル語",
+    "swedish": "スウェーデン語",
+    "hindi": "ヒンディー語",
+    "urdu": "ウルドゥー語",
+    "arabic": "アラビア語",
+    "russian": "ロシア語",
+    "chinese": "中国語",
+    "japanese": "日本語",
+    "korean": "韓国語",
+    "indonesian": "インドネシア語",
+    "polish": "ポーランド語",
+    "czech": "チェコ語",
+    "romanian": "ルーマニア語"
+  },
+  "paywall": {
+    "description": "どこでも無制限のオフラインアクセスで学んで楽しんでください",
+    "shortDescription": "プレミアムアクセスを取得",
+    "monthly": "毎月",
+    "annual": "年間",
+    "termOfUse": "利用規約",
+    "privacyTerms": "プライバシー規約",
+    "restorePurchase": "購入の復元",
+    "dialogTitle": "購読情報",
+    "dialogTrue": "購入成功",
+    "dialogFalse": "購入失敗"
+  }
+}

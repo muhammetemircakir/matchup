@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "753575356433",
+    "project_id": "matchup-bb91d",
+    "storage_bucket": "matchup-bb91d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:753575356433:android:27299342595bc29d1a69b0",
+        "android_client_info": {
+          "package_name": "com.clappyazilim.matchup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb8WDJDvA4cqVjQmFZ0YW3Ktl_D3CmjiE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
